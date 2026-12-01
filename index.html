@@ -551,6 +551,217 @@ footer{color:var(--mute);font-size:13px;text-align:center;padding:26px 0 40px}
     </div>
   </div>
 
+  <div class="hl">
+    <div>
+      <figure class="wq-anim" style="margin:0">
+        <svg id="wqSvg" viewBox="0 0 640 360" role="img" aria-label="Animated mock-up with made-up data. Part one: a field officer at a river site types a new turbidity reading on their phone and submits it; it travels to the Dataverse server as pending, appears on an admin's office computer, the admin approves it, and the approval travels back so the phone shows it is live. Part two: the data sync loop first reads and writes the same table and runs for hours until it times out; with a separate source and output table it finishes in under ten minutes." style="width:100%;height:auto;display:block;border-radius:10px;background:#eef3f9;font-family:Inter,system-ui,sans-serif">
+          <defs>
+            <linearGradient id="wqHead" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0b4f9c"/><stop offset="1" stop-color="#1e88c9"/></linearGradient>
+            <marker id="wqArr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#5b6b80"/></marker>
+          </defs>
+          <!-- PART 1: phone on site -> server -> admin in office -->
+          <g id="wqApp">
+            <text x="320" y="26" font-size="15" font-weight="700" fill="#10233d" text-anchor="middle">Water Quality Sites · how an update flows</text>
+            <text x="320" y="43" font-size="10" fill="#6b7c93" text-anchor="middle">mock-up · made-up data</text>
+            <!-- site scene -->
+            <path d="M14 318 Q40 308 66 318 T118 318 T170 318 T222 318 L222 346 L14 346Z" fill="#9fc3e4" opacity=".7"/>
+            <path d="M14 330 Q40 322 66 330 T118 330 T170 330 T222 330" fill="none" stroke="#fff" stroke-width="1.5" opacity=".7"/>
+            <rect x="182" y="262" width="6" height="58" fill="#6b7c93"/><rect x="172" y="252" width="26" height="14" rx="3" fill="#1e88c9"/>
+            <text x="185" y="248" font-size="8.5" fill="#6b7c93" text-anchor="middle">sensor</text>
+            <!-- phone -->
+            <rect x="52" y="58" width="118" height="236" rx="16" fill="#10233d"/>
+            <rect x="58" y="70" width="106" height="212" rx="8" fill="#f4f8fc"/>
+            <rect x="58" y="70" width="106" height="26" rx="8" fill="url(#wqHead)"/><rect x="58" y="86" width="106" height="10" fill="url(#wqHead)"/>
+            <text x="66" y="88" font-size="9.5" font-weight="700" fill="#fff">WQ Sites</text>
+            <text x="66" y="112" font-size="10" font-weight="700" fill="#10233d">Logan River Bridge</text>
+            <text x="66" y="124" font-size="8" fill="#6b7c93">WQ-1042</text>
+            <text x="66" y="144" font-size="8.5" fill="#6b7c93">Turbidity (NTU)</text>
+            <rect id="wqPField" x="66" y="149" width="90" height="20" rx="5" fill="#fff" stroke="#c9d6e6"/>
+            <text id="wqPVal" x="72" y="163" font-size="10.5" font-weight="600" fill="#10233d">12.4</text>
+            <text x="66" y="186" font-size="8.5" fill="#6b7c93">pH</text>
+            <rect x="66" y="191" width="90" height="20" rx="5" fill="#fff" stroke="#c9d6e6"/>
+            <text x="72" y="205" font-size="10.5" font-weight="600" fill="#10233d">7.2</text>
+            <rect id="wqPBtn" x="66" y="222" width="90" height="22" rx="6" fill="#1565c0"/>
+            <text x="111" y="237" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">Submit</text>
+            <rect id="wqPStatBg" x="62" y="252" width="98" height="20" rx="10" fill="#fff4cc" opacity="0"/>
+            <text id="wqPStat" x="111" y="266" font-size="8.5" font-weight="700" fill="#8a6a00" text-anchor="middle"></text>
+            <circle id="wqTap" r="0" fill="#1e88c9" opacity="0"/>
+            <text x="111" y="310" font-size="11" font-weight="700" fill="#10233d" text-anchor="middle">Field officer</text>
+            <text x="111" y="306" font-size="1" fill="none"> </text>
+            <!-- server -->
+            <g id="wqServer">
+              <ellipse cx="320" cy="150" rx="46" ry="12" fill="#d5e7f7" stroke="#1e88c9" stroke-width="2"/>
+              <path d="M274 150 V208 A46 12 0 0 0 366 208 V150" fill="#e8f2fb" stroke="#1e88c9" stroke-width="2"/>
+              <path d="M274 170 A46 12 0 0 0 366 170 M274 190 A46 12 0 0 0 366 190" fill="none" stroke="#1e88c9" stroke-width="1.5" opacity=".6"/>
+              <ellipse cx="320" cy="150" rx="46" ry="12" fill="#d5e7f7" stroke="#1e88c9" stroke-width="2"/>
+            </g>
+            <circle id="wqPulse" cx="320" cy="180" r="0" fill="none" stroke="#1e88c9" stroke-width="2" opacity="0"/>
+            <text x="320" y="240" font-size="12" font-weight="700" fill="#10233d" text-anchor="middle">Dataverse</text>
+            <text x="320" y="255" font-size="9.5" fill="#6b7c93" text-anchor="middle">Power Automate flow</text>
+            <text id="wqSrvTxt" x="320" y="275" font-size="9.5" font-weight="700" fill="#8a6a00" text-anchor="middle"></text>
+            <path id="wqP1" d="M170 160 C 215 130, 240 130, 272 168" fill="none" stroke="#b7c6d8" stroke-width="2" stroke-dasharray="4 5"/>
+            <path id="wqP2" d="M368 168 C 400 130, 425 130, 452 150" fill="none" stroke="#b7c6d8" stroke-width="2" stroke-dasharray="4 5"/>
+            <circle id="wqPkt" r="7" fill="#f5c542" stroke="#fff" stroke-width="2" opacity="0"/>
+            <!-- office monitor -->
+            <rect x="420" y="76" width="206" height="150" rx="10" fill="#10233d"/>
+            <rect x="427" y="83" width="192" height="136" rx="5" fill="#f4f8fc"/>
+            <rect x="427" y="83" width="192" height="22" rx="5" fill="url(#wqHead)"/><rect x="427" y="96" width="192" height="9" fill="url(#wqHead)"/>
+            <text x="435" y="98" font-size="9.5" font-weight="700" fill="#fff">WQ Sites · Admin</text>
+            <rect id="wqBadgeBg" x="560" y="88" width="52" height="13" rx="6.5" fill="#f5c542" opacity="0"/>
+            <text id="wqBadge" x="586" y="98" font-size="8" font-weight="700" fill="#10233d" text-anchor="middle" opacity="0">1 pending</text>
+            <rect x="435" y="114" width="176" height="18" rx="4" fill="#fff" stroke="#d5e0ec"/>
+            <text x="441" y="126" font-size="8.5" fill="#10233d">Albert River Weir</text><text x="604" y="126" font-size="8" fill="#6b7c93" text-anchor="end">Live</text>
+            <g id="wqORow" opacity="0">
+              <rect id="wqORowBg" x="435" y="137" width="176" height="34" rx="4" fill="#fffbea" stroke="#f5c542"/>
+              <text x="441" y="150" font-size="8.5" font-weight="700" fill="#10233d">Logan River Bridge</text>
+              <text x="441" y="164" font-size="8" fill="#6b7c93">Turbidity 12.4 → 18.9</text>
+              <rect id="wqOTagBg" x="560" y="143" width="46" height="13" rx="6.5" fill="#fff4cc"/>
+              <text id="wqOTag" x="583" y="153" font-size="7.5" font-weight="700" fill="#8a6a00" text-anchor="middle">Pending</text>
+            </g>
+            <rect x="435" y="176" width="176" height="18" rx="4" fill="#fff" stroke="#d5e0ec"/>
+            <text x="441" y="188" font-size="8.5" fill="#10233d">Oxley Creek Mouth</text><text x="604" y="188" font-size="8" fill="#6b7c93" text-anchor="end">Live</text>
+            <g id="wqOBtns" opacity="0">
+              <rect x="497" y="199" width="54" height="16" rx="4" fill="#008300"/><text x="524" y="210.5" font-size="8.5" font-weight="700" fill="#fff" text-anchor="middle">Approve</text>
+              <rect x="556" y="199" width="48" height="16" rx="4" fill="#fde2e2"/><text x="580" y="210.5" font-size="8.5" font-weight="700" fill="#c0302f" text-anchor="middle">Reject</text>
+            </g>
+            <rect x="508" y="226" width="30" height="16" fill="#10233d"/><rect x="488" y="242" width="70" height="6" rx="3" fill="#10233d"/>
+            <text x="523" y="270" font-size="11" font-weight="700" fill="#10233d" text-anchor="middle">Admin · office</text>
+          </g>
+          <!-- PART 2: the loop fix -->
+          <g id="wqLoop" opacity="0">
+            <text x="24" y="38" font-size="16" font-weight="700" fill="#10233d">Hardest problem: the sync loop that never finished</text>
+            <text id="wqLoopSub" x="24" y="60" font-size="12.5" fill="#5b6b80">Before: the loop reads and writes the same table</text>
+            <rect x="470" y="78" width="146" height="54" rx="10" fill="#fff" stroke="#d5e0ec"/>
+            <text x="543" y="96" font-size="10.5" fill="#5b6b80" text-anchor="middle">flow run time</text>
+            <text id="wqTimer" x="543" y="122" font-size="22" font-weight="700" fill="#10233d" text-anchor="middle">0:00:00</text>
+            <g id="wqBefore">
+              <rect x="110" y="170" width="150" height="80" rx="12" fill="#fff" stroke="#1e88c9" stroke-width="2"/>
+              <text x="185" y="206" font-size="13" font-weight="700" fill="#10233d" text-anchor="middle">Sites table</text>
+              <text x="185" y="224" font-size="10.5" fill="#5b6b80" text-anchor="middle">read + write</text>
+              <rect x="380" y="170" width="150" height="80" rx="12" fill="#fff" stroke="#6b7c93" stroke-width="2"/>
+              <text x="455" y="206" font-size="13" font-weight="700" fill="#10233d" text-anchor="middle">For each loop</text>
+              <text x="455" y="224" font-size="10.5" fill="#5b6b80" text-anchor="middle">Power Automate</text>
+              <path id="wqRead" d="M260 190 C 310 150, 330 150, 380 190" fill="none" stroke="#5b6b80" stroke-width="2" marker-end="url(#wqArr)"/>
+              <path id="wqWrite" d="M380 230 C 330 270, 310 270, 260 230" fill="none" stroke="#5b6b80" stroke-width="2" marker-end="url(#wqArr)"/>
+              <text x="320" y="146" font-size="10.5" fill="#5b6b80" text-anchor="middle">read</text>
+              <text x="320" y="284" font-size="10.5" fill="#5b6b80" text-anchor="middle">write back</text>
+              <circle id="wqDotB" r="6" fill="#e34948"/>
+              <g id="wqFail" opacity="0"><rect x="215" y="300" width="210" height="30" rx="15" fill="#fde2e2"/><text x="320" y="320" font-size="13" font-weight="700" fill="#c0302f" text-anchor="middle">Timed out ✕</text></g>
+            </g>
+            <g id="wqAfter" opacity="0">
+              <rect x="40" y="175" width="150" height="70" rx="12" fill="#fff" stroke="#1e88c9" stroke-width="2"/>
+              <text x="115" y="207" font-size="13" font-weight="700" fill="#10233d" text-anchor="middle">Source table</text>
+              <text x="115" y="225" font-size="10.5" fill="#5b6b80" text-anchor="middle">cleaned data</text>
+              <rect x="245" y="175" width="150" height="70" rx="12" fill="#fff" stroke="#6b7c93" stroke-width="2"/>
+              <text x="320" y="207" font-size="13" font-weight="700" fill="#10233d" text-anchor="middle">For each loop</text>
+              <text x="320" y="225" font-size="10.5" fill="#5b6b80" text-anchor="middle">27 fields mapped</text>
+              <rect x="450" y="175" width="150" height="70" rx="12" fill="#fff" stroke="#008300" stroke-width="2"/>
+              <text x="525" y="207" font-size="13" font-weight="700" fill="#10233d" text-anchor="middle">Output table</text>
+              <text x="525" y="225" font-size="10.5" fill="#5b6b80" text-anchor="middle">separate from source</text>
+              <line x1="190" y1="210" x2="243" y2="210" stroke="#5b6b80" stroke-width="2" marker-end="url(#wqArr)"/>
+              <line x1="395" y1="210" x2="448" y2="210" stroke="#5b6b80" stroke-width="2" marker-end="url(#wqArr)"/>
+              <g id="wqDotsA"></g>
+              <g id="wqDone" opacity="0"><rect x="200" y="290" width="240" height="30" rx="15" fill="#dcf3dc"/><text x="320" y="310" font-size="13" font-weight="700" fill="#007000" text-anchor="middle">Done in under 10 minutes ✓</text></g>
+            </g>
+          </g>
+          <!-- cursor -->
+          <path id="wqCursor" d="M0 0 L0 16 L4.5 12 L7.5 19 L10 18 L7 11 L13 11 Z" fill="#10233d" stroke="#fff" stroke-width="1.2"/>
+          <circle id="wqClick" r="0" fill="none" stroke="#1e88c9" stroke-width="2"/>
+        </svg>
+        <figcaption class="cap">Mock-up with made-up data (the real app is internal). First: a field officer enters a new reading on their phone at the site, it is saved to Dataverse as pending, and an admin in the office approves it before it goes live. Then the hardest problem I solved: the sync loop read and wrote the same table and ran for hours until it timed out; cleaning the data and giving it a separate output table got it done in under 10 minutes.</figcaption>
+      </figure>
+      <script>
+      (function(){
+        var svg=document.getElementById('wqSvg'); if(!svg) return;
+        var NS='http://www.w3.org/2000/svg', $=function(i){return document.getElementById(i)};
+        function el(tag,attrs,parent,text){ var e=document.createElementNS(NS,tag); for(var k in attrs) e.setAttribute(k,attrs[k]); if(text!=null) e.textContent=text; if(parent) parent.appendChild(e); return e; }
+        function clamp(v){return Math.max(0,Math.min(1,v))}
+        function ease(v){v=clamp(v);return v*v*(3-2*v)}
+        function show(g,on){ g.setAttribute('opacity',on?1:0); }
+        // part 2 dots
+        var dotsA=[]; for(var i=0;i<6;i++) dotsA.push(el('circle',{r:5,fill:'#1e88c9'},$('wqDotsA')));
+        var read=$('wqRead'), write=$('wqWrite'), Lr=read.getTotalLength(), Lw=write.getTotalLength();
+        var cur=$('wqCursor'), ck=$('wqClick'), pkt=$('wqPkt'), P1p=$('wqP1'), P2p=$('wqP2'), L1=P1p.getTotalLength(), L2=P2p.getTotalLength();
+        function along(path,L,u,rev){ var q=path.getPointAtLength(L*(rev?1-u:u)); return [q.x,q.y]; }
+        var P1=11.6, P2=9.2, T=P1+P2+0.6;
+        function fmt(sec){ var h=Math.floor(sec/3600), m=Math.floor(sec%3600/60), s=Math.floor(sec%60); return h+':'+(m<10?'0':'')+m+':'+(s<10?'0':'')+s; }
+        function draw(t){
+          var inP2=t>=P1, fadeA=1-clamp((t-P1+0.3)/0.4), fadeB=clamp((t-P1)/0.4)*(1-clamp((t-(T-0.5))/0.5));
+          $('wqApp').setAttribute('opacity',Math.max(fadeA, t<0.4?clamp(t/0.4):fadeA).toFixed(2));
+          $('wqLoop').setAttribute('opacity',fadeB.toFixed(2));
+          // ---- part 1 ----
+          var typing=t>=1.2, nt='18.9', k=typing?Math.min(4,Math.floor((t-1.2)/0.3)+1):0;
+          $('wqPVal').textContent=t<1.2?'12.4':(t<1.3?'':nt.slice(0,k))+(t>=1.2&&t<2.6&&Math.floor(t*3)%2?'|':'');
+          $('wqPField').setAttribute('stroke',t>=0.9&&t<2.9?'#1e88c9':'#c9d6e6');
+          // taps on the phone
+          var tp=null; if(t>=0.8&&t<1.2) tp=[110,159,t-0.8]; if(t>=2.9&&t<3.3) tp=[111,233,t-2.9];
+          var tap=$('wqTap'); if(tp){ tap.setAttribute('cx',tp[0]); tap.setAttribute('cy',tp[1]); tap.setAttribute('r',(6+tp[2]*30).toFixed(1)); tap.setAttribute('opacity',(0.5-tp[2]*1.2).toFixed(2)); } else tap.setAttribute('opacity',0);
+          $('wqPBtn').setAttribute('fill',t>=2.9&&t<3.2?'#0b4f9c':'#1565c0');
+          var sent=t>=3.1, approvedBack=t>=10.2;
+          $('wqPStat').textContent=approvedBack?'Approved · Live':(sent?'Sent · pending':'');
+          $('wqPStat').setAttribute('fill',approvedBack?'#007000':'#8a6a00');
+          $('wqPStatBg').setAttribute('fill',approvedBack?'#dcf3dc':'#fff4cc'); $('wqPStatBg').setAttribute('opacity',sent?1:0);
+          // packet trips
+          var pos=null, col='#f5c542';
+          if(t>=3.2&&t<4.4) pos=along(P1p,L1,ease((t-3.2)/1.2));
+          else if(t>=4.8&&t<6.0) pos=along(P2p,L2,ease((t-4.8)/1.2));
+          else if(t>=7.9&&t<9.0){ pos=along(P2p,L2,ease((t-7.9)/1.1),true); col='#2ecc71'; }
+          else if(t>=9.1&&t<10.2){ pos=along(P1p,L1,ease((t-9.1)/1.1),true); col='#2ecc71'; }
+          if(pos){ pkt.setAttribute('cx',pos[0].toFixed(1)); pkt.setAttribute('cy',pos[1].toFixed(1)); pkt.setAttribute('fill',col); pkt.setAttribute('opacity',1); } else pkt.setAttribute('opacity',0);
+          var pu=null; if(t>=4.4&&t<4.9) pu=[t-4.4,'#f5c542']; if(t>=9.0&&t<9.5) pu=[t-9.0,'#2ecc71'];
+          var pl=$('wqPulse'); if(pu){ pl.setAttribute('r',(20+pu[0]*80).toFixed(1)); pl.setAttribute('opacity',(1-pu[0]*2).toFixed(2)); pl.setAttribute('stroke',pu[1]); } else pl.setAttribute('opacity',0);
+          var srv=t>=9.0?'saved · live':(t>=4.4?'saved · pending':''); $('wqSrvTxt').textContent=srv; $('wqSrvTxt').setAttribute('fill',t>=9.0?'#007000':'#8a6a00');
+          // office
+          var arrived=t>=6.0, approved=t>=7.8;
+          $('wqORow').setAttribute('opacity',clamp((t-6.0)/0.3).toFixed(2));
+          $('wqBadge').setAttribute('opacity',arrived&&!approved?1:0); $('wqBadgeBg').setAttribute('opacity',arrived&&!approved?1:0);
+          $('wqOBtns').setAttribute('opacity',arrived&&!approved?clamp((t-6.2)/0.3).toFixed(2):0);
+          $('wqOTag').textContent=approved?'Live':'Pending'; $('wqOTag').setAttribute('fill',approved?'#007000':'#8a6a00');
+          $('wqOTagBg').setAttribute('fill',approved?'#dcf3dc':'#fff4cc');
+          $('wqORowBg').setAttribute('fill',approved?'#f2fbf2':'#fffbea'); $('wqORowBg').setAttribute('stroke',approved?'#2ecc71':'#f5c542');
+          // admin mouse
+          var mk=[[0,600,300],[6.3,600,300],[7.2,524,208],[7.9,524,208],[8.6,600,300]], mp=mk[mk.length-1].slice(1);
+          for(var i=1;i<mk.length;i++){ if(t<=mk[i][0]){ var A=mk[i-1],B=mk[i],uu=ease((t-A[0])/(B[0]-A[0]||1)); mp=[A[1]+(B[1]-A[1])*uu,A[2]+(B[2]-A[2])*uu]; break; } }
+          if(!inP2){ cur.setAttribute('transform','translate('+mp[0].toFixed(1)+','+mp[1].toFixed(1)+')'); cur.setAttribute('opacity',(t>=6.2&&t<8.8?1:0)*fadeA);
+            var d=t-7.5; ck.setAttribute('cx',mp[0]); ck.setAttribute('cy',mp[1]); ck.setAttribute('r',d>=0&&d<.35?(4+d*50).toFixed(1):0); ck.setAttribute('opacity',d>=0&&d<.35?(1-d/.35).toFixed(2):0); }
+          else { cur.setAttribute('opacity',0); ck.setAttribute('opacity',0); }
+          // ---- part 2 ----
+          var u=t-P1, before=u<4.6;
+          show($('wqBefore'),before); $('wqAfter').setAttribute('opacity',before?0:clamp((u-4.6)/0.3).toFixed(2));
+          $('wqLoopSub').textContent=before?'Before: the loop reads and writes the same table':'After: clean data, separate output table';
+          var timer=$('wqTimer');
+          if(before){ var secs=Math.min(4*3600,Math.pow(clamp(u/3.4),1.6)*4*3600); timer.textContent=fmt(secs); timer.setAttribute('fill',u>3.4?'#c0302f':'#10233d');
+            $('wqFail').setAttribute('opacity',clamp((u-3.4)/0.3).toFixed(2));
+            var ph=(u*0.9)%1, pt=ph<.5?read.getPointAtLength(Lr*ph*2):write.getPointAtLength(Lw*(ph-.5)*2);
+            $('wqDotB').setAttribute('cx',pt.x.toFixed(1)); $('wqDotB').setAttribute('cy',pt.y.toFixed(1)); $('wqDotB').setAttribute('opacity',u>3.4?.3:1); }
+          else { var v=u-4.6, run=clamp(v/3.0); timer.textContent=run<1?fmt(run*9.3*60):'< 0:10:00'; timer.setAttribute('fill',run<1?'#10233d':'#007000');
+            $('wqDone').setAttribute('opacity',clamp((v-3.0)/0.3).toFixed(2));
+            dotsA.forEach(function(d,i){ var s=clamp((v-i*0.4)/1.6), x=115+410*s; d.setAttribute('cx',x.toFixed(1)); d.setAttribute('cy',210); d.setAttribute('opacity',v>i*0.4&&s<1?1:0);
+              d.setAttribute('fill',x>450?'#008300':'#1e88c9'); }); }
+        }
+        var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if(reduce){ draw(6.8); return; }
+        var t0=null; function loop(now){ if(t0===null)t0=now; draw(((now-t0)/1000)%T); requestAnimationFrame(loop); }
+        requestAnimationFrame(loop);
+      })();
+      </script>
+    </div>
+    <div>
+      <div class="kicker">SOFTWARE DEVELOPMENT INTERNSHIP · QUEENSLAND GOVERNMENT (DETSI) · 2025</div>
+      <h3>Water Quality Site Manager (Power Apps)</h3>
+      <p>The water quality team tracked its monitoring sites by hand. I built a Power Apps app so field officers can update a site from their phone, and an admin in the office reviews each change before it goes live, with Power Automate and Dataverse behind it.</p>
+      <p><b>Interface.</b> I designed it from scratch so field staff could pick it up without training: a water-blue theme to match the team's work, a search bar at the top, consistent spacing across screens, and a header banner. Buttons only appear when they're relevant to the current mode (View, Add, Edit or Delete), so it's always clear what to do next. Picking an existing Location ID fills in the rest of the form, so there's less retyping and fewer errors.</p>
+      <p><b>Approval workflow.</b> New sites and edits are held as "Pending Admin Approval", and only authorised admins can sign them off (role-based access).</p>
+      <p><b>Data.</b> I worked from an SQL export the team gave me: converted it into Dataverse tables, then built a Power Automate flow to process and load the records, checking all 27 fields against the source.</p>
+      <p><b>Hardest problem.</b> The sync loop kept running until it timed out. Over three days I traced it to two causes: messy data (wrong headers, and values where there shouldn't be any), and the flow reading and writing the same table at once. Cleaning the data and giving the flow a separate output table cut the run from hours to under 10 minutes.</p>
+      <div class="stats">
+        <div><b>&lt; 10 min</b><span>sync run time, down from hours</span></div>
+        <div><b>27</b><span>fields mapped and checked against the source</span></div>
+      </div>
+      <div class="stack"><span class="tag">Power Apps</span><span class="tag">Power Fx</span><span class="tag">Power Automate</span><span class="tag">Dataverse</span><span class="tag">SQL</span><span class="tag">UI design</span></div>
+    </div>
+  </div>
+
   <div class="label" style="margin-top:26px">ALL PROJECTS</div>
   <div class="tools">
     <div id="chips" style="display:flex;gap:8px;flex-wrap:wrap"></div>
@@ -581,6 +792,7 @@ document.getElementById('stack').innerHTML=stack.map(s=>`<span class="tag">${s}<
 
 const projects=[
  {cat:"Software",t:"Flooded Road Detection Pipeline",u:"EGH490 Honours · 2026",d:"Road segmentation (0.964 IoU on an unseen location), a tuned YOLOv8n flood detector gated to the road, and LiDAR distance to the water.",tags:["Python","YOLO","Segmentation","LiDAR"]},
+ {cat:"Software",t:"Water Quality Site Manager",u:"DETSI software internship · 2025",d:"A Power Apps app for field officers to update monitoring sites from their phone, with admin approval, Power Automate and Dataverse; cut the data sync from hours to under 10 minutes.",tags:["Power Apps","Power Automate","Dataverse"]},
  {cat:"Electronics",t:"Fail-Safe Phase Monitoring Circuit",u:"Unidus internship · 2026",d:"A 24 V relay-logic circuit that detects an open-circuit phase on a three-phase motor and trips a fail-safe, simulated in Falstad and simplified to a single monitoring line.",tags:["Relay logic","Three-phase","Falstad"]},
  {cat:"Electronics",t:"PV Inverter Harmonics and Filter Design",u:"EGH454 · 2026",d:"Harmonic study of a 1.5 MW PV inverter at a 33 kV PCC, filter design and insulation-life assessment.",tags:["Simulink","Power quality"]},
  {cat:"Robotics",t:"Particle Filter Robot Localisation",u:"EGB439 Advanced Robotics · 2026",d:"Global localisation of a PenguinPi robot from camera sightings of beacons and wheel odometry, then driving to a target from the estimated position.",tags:["Python","Particle filter","Robotics"]},
